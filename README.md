@@ -315,7 +315,7 @@
 <h2>Final Penetration Testing Report</h2>
 
 <p>
-  <a href="https://docs.google.com/document/d/1S91pNKWORJVoqCHs6D7gn-PnoARJPDsLtPUc0HNJ55I/edit?usp=drivesdk" target="_blank">
+  <a href="https://drive.google.com/file/d/1va0s2HerMM1whpxmtMMgdfpJSKtZvj0C/view?usp=drive_link">
     View MEDIROZA GENERAL HOSPITAL – BLACK-BOX PENETRATION TESTING REPORT
   </a>
 </p>
